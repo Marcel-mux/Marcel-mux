@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="232" viewBox="0 0 900 232" role="img" aria-label="Production System Topology: Interfaces to 9Router Gateway to OCI ARM64 Runtime">
+  <defs>
+    <marker id="arrow-light" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 6.5 4 L 1 6.5" fill="none" stroke="#0066ff" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+    <marker id="arrow-muted-light" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 6.5 4 L 1 6.5" fill="none" stroke="#c8d0de" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+  </defs>
+
+  <!-- Outer container -->
+  <rect x="0.5" y="0.5" width="899" height="231" rx="14" fill="#ffffff" stroke="#e1e5ed" stroke-width="1"/>
+
+  <!-- Header bar -->
+  <text x="26" y="28" font-family="'JetBrains Mono', ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace" font-size="10.5" font-weight="600" fill="#5a6270" letter-spacing="0.8">SYSTEM TOPOLOGY · HOW MY STACK CONNECTS</text>
+  <text x="874" y="28" text-anchor="end" font-family="'JetBrains Mono', ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace" font-size="10.5" fill="#858d9c">SELF-HOSTED · ZERO-TRUST MESH</text>
+  <line x1="0" y1="42" x2="900" y2="42" stroke="#eaedf3" stroke-width="1"/>
+
+  <!-- Column headers -->
+  <text x="26" y="64" font-family="'JetBrains Mono', ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace" font-size="10" font-weight="600" fill="#0066ff" letter-spacing="0.7">01 / CLIENT INTERFACES</text>
+  <text x="334" y="64" font-family="'JetBrains Mono', ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace" font-size="10" font-weight="600" fill="#0066ff" letter-spacing="0.7">02 / ROUTING &amp; HEALING</text>
+  <text x="642" y="64" font-family="'JetBrains Mono', ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace" font-size="10" font-weight="600" fill="#15803d" letter-spacing="0.7">03 / RUNTIME &amp; INFRA</text>
+
+  <!-- Connectors Col 1 -> Col 2 (evenly spaced arrival points) -->
+  <path d="M 262 96 C 296 96, 296 92, 330 92" fill="none" stroke="#0066ff" stroke-width="1.35" opacity="0.8" marker-end="url(#arrow-light)"/>
+  <path d="M 262 145 C 296 145, 296 109, 330 109" fill="none" stroke="#0066ff" stroke-width="1.35" opacity="0.8" marker-end="url(#arrow-light)"/>
+  <path d="M 262 194 C 298 194, 298 126, 330 126" fill="none" stroke="#0066ff" stroke-width="1.35" opacity="0.8" marker-end="url(#arrow-light)"/>
+
+  <!-- Connector Guard -> 9Router -->
+  <line x1="452" y1="166" x2="452" y2="146" stroke="#0066ff" stroke-width="1.35" stroke-dasharray="3 2.5" marker-end="url(#arrow-light)"/>
+
+  <!-- Connectors Col 2 -> Col 3 -->
+  <path d="M 570 100 C 604 100, 604 96, 638 96" fill="none" stroke="#c8d0de" stroke-width="1.35" marker-end="url(#arrow-muted-light)"/>
+  <path d="M 570 118 C 604 118, 604 145, 638 145" fill="none" stroke="#c8d0de" stroke-width="1.35" marker-end="url(#arrow-muted-light)"/>
+  <path d="M 570 191 C 604 191, 604 194, 638 194" fill="none" stroke="#c8d0de" stroke-width="1.35" marker-end="url(#arrow-muted-light)"/>
+
+  <!-- COLUMN 1: INTERFACES -->
+  <g>
+    <rect x="26" y="75" width="236" height="42" rx="8" fill="#f8f9fb" stroke="#e1e5ed" stroke-width="1"/>
+    <text x="40" y="94" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="600" fill="#111214">Hermes Cockpit</text>
+    <text x="40" y="109" font-family="'JetBrains Mono', ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace" font-size="9.5" fill="#5a6270">Mobile PWA · WS · Brotli proxy</text>
+
+    <rect x="26" y="124" width="236" height="42" rx="8" fill="#f8f9fb" stroke="#e1e5ed" stroke-width="1"/>
+    <text x="40" y="143" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="600" fill="#111214">Antigravity Discord GW</text>
+    <text x="40" y="158" font-family="'JetBrains Mono', ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace" font-size="9.5" fill="#5a6270">Python · FTS5 · MCP memory</text>
+
+    <rect x="26" y="173" width="236" height="42" rx="8" fill="#f8f9fb" stroke="#e1e5ed" stroke-width="1"/>
+    <text x="40" y="192" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="600" fill="#111214">WhatsApp &amp; Telegram Bots</text>
+    <text x="40" y="207" font-family="'JetBrains Mono', ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace" font-size="9.5" fill="#5a6270">Baileys · Multi-agent · Vision</text>
+  </g>
+
+  <!-- COLUMN 2: ROUTING & GUARD -->
+  <g>
+    <!-- Primary highlighted node -->
+    <rect x="334" y="75" width="236" height="68" rx="9" fill="#edf4ff" stroke="#c2dbff" stroke-width="1.2"/>
+    <circle cx="350" cy="96" r="3.5" fill="#0066ff"/>
+    <text x="362" y="100" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="700" fill="#111214">9Router AI Gateway</text>
+    <text x="350" y="118" font-family="'JetBrains Mono', ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace" font-size="9.5" fill="#383e4a">:20128 · 22 routes · 7 providers</text>
+    <text x="350" y="133" font-family="'JetBrains Mono', ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace" font-size="9.5" fill="#0066ff">Auto-fallback combos · SQLite</text>
+
+    <!-- Guard node -->
+    <rect x="334" y="166" width="236" height="49" rx="8" fill="#f8f9fb" stroke="#e1e5ed" stroke-width="1"/>
+    <text x="348" y="187" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="600" fill="#111214">Antigravity Guard</text>
+    <text x="348" y="203" font-family="'JetBrains Mono', ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace" font-size="9.5" fill="#5a6270">OAuth auto-heal · anti-lock</text>
+  </g>
+
+  <!-- COLUMN 3: RUNTIME & INFRA -->
+  <g>
+    <rect x="642" y="75" width="232" height="42" rx="8" fill="#f8f9fb" stroke="#e1e5ed" stroke-width="1"/>
+    <text x="656" y="94" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="600" fill="#111214">Oracle Cloud ARM64</text>
+    <text x="656" y="109" font-family="'JetBrains Mono', ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace" font-size="9.5" fill="#5a6270">4 OCPU · 24 GB · Ubuntu 26.04</text>
+
+    <rect x="642" y="124" width="232" height="42" rx="8" fill="#f8f9fb" stroke="#e1e5ed" stroke-width="1"/>
+    <text x="656" y="143" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="600" fill="#111214">Tailscale Zero-Trust Mesh</text>
+    <text x="656" y="158" font-family="'JetBrains Mono', ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace" font-size="9.5" fill="#5a6270">6 nodes · EndeavourOS · CachyOS</text>
+
+    <rect x="642" y="173" width="232" height="42" rx="8" fill="#f8f9fb" stroke="#e1e5ed" stroke-width="1"/>
+    <text x="656" y="192" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="600" fill="#111214">systemd &amp; Security Ops</text>
+    <text x="656" y="207" font-family="'JetBrains Mono', ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace" font-size="9.5" fill="#5a6270">10 daemons · Fail2ban · 18 cron</text>
+  </g>
+</svg>

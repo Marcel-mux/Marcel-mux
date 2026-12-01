@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="244" viewBox="0 0 900 244" role="img" aria-label="Marcelino M. Turangan — AI Systems, Web/PWA and Linux Ops">
+  <defs>
+    <pattern id="grid-light" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="1.5" cy="1.5" r="1" fill="#d5dbe6" opacity="0.65"/>
+    </pattern>
+    <radialGradient id="glow-light" cx="16%" cy="10%" r="58%">
+      <stop offset="0%" stop-color="#0066ff" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#0066ff" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="top-line-light" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0066ff" stop-opacity="0.9"/>
+      <stop offset="45%" stop-color="#0066ff" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#e1e5ed" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="card-clip-light">
+      <rect x="0.5" y="0.5" width="899" height="243" rx="14"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#card-clip-light)">
+    <rect x="0" y="0" width="900" height="244" fill="#ffffff"/>
+    <rect x="0" y="0" width="900" height="244" fill="url(#grid-light)"/>
+    <rect x="0" y="0" width="900" height="244" fill="url(#glow-light)"/>
+    <rect x="0" y="0" width="900" height="2.5" fill="url(#top-line-light)"/>
+  </g>
+  <rect x="0.5" y="0.5" width="899" height="243" rx="14" fill="none" stroke="#e1e5ed" stroke-width="1"/>
+
+  <!-- Left column -->
+  <!-- Status pill -->
+  <rect x="34" y="28" width="236" height="24" rx="12" fill="#ecfdf3" stroke="#bbf7d0" stroke-width="1"/>
+  <circle cx="48" cy="40" r="3.5" fill="#15803d"/>
+  <text x="59" y="43.5" font-family="'JetBrains Mono', ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace" font-size="10" font-weight="600" fill="#15803d" letter-spacing="0.4">ONLINE · IKN NUSANTARA · UTC+8</text>
+
+  <!-- Name -->
+  <text x="34" y="96" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="31" font-weight="700" fill="#111214" letter-spacing="-0.6">Marcelino M. Turangan</text>
+
+  <!-- Handle + Role (single text element with tspans for cross-OS metric safety) -->
+  <text x="34" y="123" font-size="13.5">
+    <tspan font-family="'JetBrains Mono', ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace" font-weight="600" fill="#0066ff">@Marcel-mux</tspan>
+    <tspan font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-weight="500" fill="#5a6270">  ·  AI Systems, Web/PWA &amp; Linux Ops</tspan>
+  </text>
+
+  <!-- Positioning copy -->
+  <text x="34" y="156" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#383e4a">Building autonomous AI agent tooling, mobile-first PWAs,</text>
+  <text x="34" y="177" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#383e4a">and 24/7 self-hosted ARM64 Linux infrastructure.</text>
+
+  <!-- Bottom focus chips (centered text inside each pill) -->
+  <g font-family="'JetBrains Mono', ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace" font-size="10.8" fill="#383e4a" text-anchor="middle">
+    <rect x="34" y="198" width="164" height="24" rx="6" fill="#f4f6fa" stroke="#e1e5ed" stroke-width="1"/>
+    <text x="116" y="213.5">Hermes &amp; Antigravity</text>
+
+    <rect x="206" y="198" width="174" height="24" rx="6" fill="#f4f6fa" stroke="#e1e5ed" stroke-width="1"/>
+    <text x="293" y="213.5">Next.js · TS · Python</text>
+
+    <rect x="388" y="198" width="144" height="24" rx="6" fill="#f4f6fa" stroke="#e1e5ed" stroke-width="1"/>
+    <text x="460" y="213.5">ARM64 · Tailscale</text>
+  </g>
+
+  <!-- Right column: Ops Telemetry Panel -->
+  <rect x="572" y="24" width="298" height="196" rx="10" fill="#f8f9fb" stroke="#e1e5ed" stroke-width="1"/>
+  <!-- Panel header bar -->
+  <circle cx="590" cy="42" r="3.5" fill="#d0d6e0"/>
+  <circle cx="602" cy="42" r="3.5" fill="#d0d6e0"/>
+  <circle cx="614" cy="42" r="3.5" fill="#d0d6e0"/>
+  <text x="628" y="45.5" font-family="'JetBrains Mono', ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11" font-weight="500" fill="#383e4a">muxoracle@oci-arm64</text>
+  <rect x="814" y="32" width="44" height="19" rx="5" fill="#edf4ff" stroke="#c2dbff" stroke-width="1"/>
+  <text x="836" y="44.5" text-anchor="middle" font-family="'JetBrains Mono', ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace" font-size="9.5" font-weight="600" fill="#0066ff">24/7</text>
+  <line x1="572" y1="60" x2="870" y2="60" stroke="#eaedf3" stroke-width="1"/>
+
+  <!-- Telemetry key-value rows -->
+  <g font-family="'JetBrains Mono', ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11.5">
+    <text x="588" y="86" fill="#5a6270">LINUX</text>
+    <text x="854" y="86" text-anchor="end" fill="#111214" font-weight="500">6+ yrs daily driver</text>
+
+    <line x1="588" y1="98" x2="854" y2="98" stroke="#eaedf3" stroke-width="1"/>
+
+    <text x="588" y="118" fill="#5a6270">FLEET</text>
+    <text x="854" y="118" text-anchor="end" fill="#111214" font-weight="500">24 vCPU · 72 GB RAM</text>
+
+    <line x1="588" y1="130" x2="854" y2="130" stroke="#eaedf3" stroke-width="1"/>
+
+    <text x="588" y="150" fill="#5a6270">RUNTIME</text>
+    <text x="854" y="150" text-anchor="end" fill="#111214" font-weight="500">10 daemons · 18 cron</text>
+
+    <line x1="588" y1="162" x2="854" y2="162" stroke="#eaedf3" stroke-width="1"/>
+
+    <text x="588" y="182" fill="#5a6270">GATEWAY</text>
+    <text x="854" y="182" text-anchor="end" fill="#0066ff" font-weight="500">22 LLM routes (:20128)</text>
+  </g>
+
+  <!-- Panel footer -->
+  <line x1="572" y1="194" x2="870" y2="194" stroke="#eaedf3" stroke-width="1"/>
+  <text x="588" y="211" font-family="'JetBrains Mono', ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace" font-size="10" fill="#858d9c">ap-singapore-1  ·  6 Tailscale mesh nodes</text>
+</svg>
